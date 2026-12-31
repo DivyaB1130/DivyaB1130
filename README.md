@@ -64,7 +64,7 @@
 ---
 
 ### 📜 [The Planned Partition](https://divyab1130.github.io/#entry-partition)
-*Caste and Religion in a Divided Punjab, 1858–1947: AS Research Seminar paper (2026)*
+*Caste and Religion in a Divided Punjab, 1858-1947: AS Research Seminar paper (2026)*
 - **Overview:** How British policy after 1857, starting with the 1881 Census of Panjab, turned a diverse population into rigid political communities, and how that shaped the violence of 1947.
 - **Sources:** The 1881 census, the Indian Councils Act of 1909, Mountbatten's June 1947 broadcast, 1947 newspapers and Stanford's Partition oral-history archive.
 - **📄 [Read the Paper](https://divyab1130.github.io/#entry-partition)**
