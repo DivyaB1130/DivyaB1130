@@ -1,7 +1,7 @@
 ## 👋 Hi there, I'm Divya!
 ## 🚀 About Me
 
-#### I'm a high school student at St. Andrew's School (Class of 2027) leaning towards studying **chemistry and biology**. I'm most interested in where chemistry and biology meet the communities they affect, like carbon removal in seawater. I also like to code and build, mostly as a tool for computation: the seawater carbonate model and titration simulator on my portfolio are scientific programming in that spirit.
+#### I'm a high school student at St. Andrew's School (Class of 2027) leaning toward studying **chemistry and biology**. I'm most interested in where chemistry and biology meet the communities they affect, like carbon removal in seawater. I also like to code and build, mostly as a tool for computation: the seawater carbonate model and titration simulator on my portfolio are scientific programming in that spirit.
 #### I've come back to code every summer since 2023 to keep getting better at it: four summers with Kode With Klossy (web development, mobile apps, data science and AI/ML), plus the Girls Who Code Summer Immersion Program. This past summer I also researched climate chemistry at Harvard.
 #### 🔗 [Portfolio](https://divyab1130.github.io/)
 #### 🔗 [LinkedIn](https://www.linkedin.com/in/divya-bhatia1130/)
@@ -13,7 +13,7 @@
 *My interactive portfolio site, built around a universal pH indicator*
 - **Overview:** A single-page portfolio where the background shifts along the pH scale as you scroll, from acidic red to alkaline violet, echoing my ocean alkalinity research. Projects appear as a "reaction network" of the fields they draw on.
 - **Technologies:** HTML, CSS, JavaScript (ES modules, no build step), SVG, pdf.js
-- **Features:** Live seawater carbonate model for ocean alkalinity enhancement, titration simulator, greenhouse-effect quiz, in-page reader for my slides, paper and magazines, WCAG AA contrast at every point of the colour scale, printable résumé.
+- **Features:** Live seawater carbonate model for ocean alkalinity enhancement, titration simulator, greenhouse-effect quiz, in-page reader for my slides, paper and magazines, WCAG AA contrast at every point of the color scale, printable résumé.
 - **🌐 [Visit the Site](https://divyab1130.github.io/)**
 
 ---
@@ -40,7 +40,7 @@
 *My first SwiftUI app: Kode With Klossy Mobile App Development*
 - **Overview:** A one-screen "All About Me!" profile with photo cards for me, my family, my friends and Simba.
 - **Technologies:** Swift, SwiftUI, Xcode
-- **Features:** Layered stacks, rounded photo cards with shadows, custom background colour.
+- **Features:** Layered stacks, rounded photo cards with shadows, custom background color.
 - **📄 [View Project README](https://github.com/DivyaB1130/About-Me-Project/blob/main/README.md)**
 
 ---
@@ -74,7 +74,7 @@
 ### 🌾 [Why Cattails Stop at the Shoreline](https://divyab1130.github.io/#entry-cattails)
 *Field study with Josephine: winner, Curiosity Quest Night (2024)*
 - **Overview:** Cattails crowd the edge of a retention pond but never reach the middle. Depth didn't explain it, so we built a probe and measured how hard the pond bottom was in four zones: cattails grow where the bottom is soft.
-- **Methods:** Depth measurements, a peer bathymetric map, a handmade force probe (after rejecting prototypes) and a colour-coded force map.
+- **Methods:** Depth measurements, a peer bathymetric map, a handmade force probe (after rejecting prototypes) and a color-coded force map.
 - **📄 [See the Photos and Data](https://divyab1130.github.io/#entry-cattails)**
 
 ---
