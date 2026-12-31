@@ -2,7 +2,7 @@
 ## 🚀 About Me
 
 #### I'm a high school student at St. Andrew's School (Class of 2027) leaning towards studying **chemistry and biology**. I'm most interested in where chemistry and biology meet the communities they affect, like carbon removal in seawater. I also like to code and build, mostly as a tool for computation: the seawater carbonate model and titration simulator on my portfolio are scientific programming in that spirit.
-#### I've spent four summers coding with Kode With Klossy (web development, mobile apps, data science and AI/ML), completed the Girls Who Code Summer Immersion Program, and researched climate chemistry over this past summer at Harvard.
+#### I've come back to code every summer since 2023 to keep getting better at it: four summers with Kode With Klossy (web development, mobile apps, data science and AI/ML), plus the Girls Who Code Summer Immersion Program. This past summer I also researched climate chemistry at Harvard.
 #### 🔗 [Portfolio](https://divyab1130.github.io/)
 #### 🔗 [LinkedIn](https://www.linkedin.com/in/divya-bhatia1130/)
 
